@@ -2,14 +2,9 @@
   "version": "1.1.0",
   "files": [
     {
-      "url": "https://example.com/releases/config.json",
-      "path": "config.json",
-      "sha256": "A1B2C3D4E5F60718293A4B5C6D7E8F9A0B1C2D3E4F5A6B7C8D9E0F1A2B3C4D5"
-    },
-    {
-      "url": "https://example.com/releases/advanced-settings.json",
-      "path": "advanced-settings.json",
-      "sha256": "F9E8D7C6B5A40321FEDCBA9876543210A7B6C5D4E3F2A1B0C9D8E7F6A5B4C3D2"
+      "url": "https://raw.githubusercontent.com/hmdsazzad17/test/main/README.md",
+      "path": "README.md",
+      "sha256": "1ED7F729D514DDBDDAAC5944A07298C3C896099AE3CAB8667030145CF8FF0E47"
     }
   ],
   "commands": [
