@@ -1,0 +1,6 @@
+{
+  "allow_update": true,
+  "version": "1.0.2",
+  "manifest_url": "https://raw.githubusercontent.com/hmdsazzad17/files/refs/heads/main/update.txt",
+  "manifest_sha256": "REPLACE_WITH_64_CHARACTER_SHA256"
+}
